@@ -1,0 +1,39 @@
+{
+  "name": "Hospital Readmission Sunrise",
+  "dataColors": ["#E8781E", "#2F4858", "#F2B134", "#33807A", "#C8452D", "#7A9E7E", "#8C6D5A", "#A7B0B8"],
+  "background": "#FFFFFF",
+  "foreground": "#2F3437",
+  "tableAccent": "#E8781E",
+  "good": "#3E8E5A",
+  "neutral": "#F2B134",
+  "bad": "#C8382D",
+  "maximum": "#C8382D",
+  "center": "#F7C65C",
+  "minimum": "#FFF4D6",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 13, "color": "#2F3437" },
+    "header": { "fontFace": "Segoe UI Semibold", "fontSize": 11, "color": "#2F3437" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#55595C" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 28, "color": "#2F3437" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": false }],
+        "border": [{ "show": false }],
+        "dropShadow": [{ "show": false }],
+        "title": [{ "show": true, "fontColor": { "solid": { "color": "#2F3437" } }, "alignment": "left" }]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "columnHeaders": [{ "backColor": { "solid": { "color": "#FFE7A8" } }, "fontColor": { "solid": { "color": "#2F3437" } } }]
+      }
+    },
+    "pivotTable": {
+      "*": {
+        "columnHeaders": [{ "backColor": { "solid": { "color": "#FFE7A8" } }, "fontColor": { "solid": { "color": "#2F3437" } } }]
+      }
+    }
+  }
+}
